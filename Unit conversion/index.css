@@ -1,0 +1,88 @@
+.unit{
+background-color: #F4F4F4;
+width: 550px;
+height: 728px;
+margin-top: 30px
+;
+}
+.metric{
+    background-color: #6943FF;
+    color:#ffffff;
+    height: 245px;
+    text-align: center;
+    padding-bottom:10px;
+    
+}
+.metricunit{
+padding-top: 33px;
+padding-left: 51px;
+width: 448.4px;
+font-family: inter ;
+font-size: 28px;
+font-weight: bold;
+text-shadow: 2px 2px 2px black;
+}
+#metricbox{
+    background-image: url("Rectangle 14.png");
+    width: 117px;
+    height: px;
+    opacity: 100%;
+    margin-left: 217px;
+margin-top: 10px;
+margin-bottom: 10px;
+    border-radius:5px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding-top: 5px;
+    background-color: #D9D9D9;
+    box-shadow: none;
+
+
+}
+span{
+    font-size: 58px;
+    font-family: inter;
+    width: 211px;
+    height: 53px;
+    font-weight: bolder;
+
+}
+button{
+background-color: #ffffff;
+color:#3D3D3D;
+border: 0px;
+border-radius: 3px;
+font-family: inter;
+width: 117px;
+height: 30px;
+font-size: 15px;
+}
+.length{
+background-color: #ffffff;
+text-align: center;
+width: 500px;
+height: 109px;
+margin-left: 25px;
+margin-top: 30px;
+padding-top: 25px;
+}
+.lengthm1{
+    color: #5A537B;
+    font-family: inter;
+    line-height: 20px;
+    width: 346px;
+    height: 25px;
+    padding-left: 77px;
+    padding-top: 25pxpx;
+    font-size: 20px;
+    font-weight:bold;
+
+}
+.lengthm{
+color: #353535;
+padding-left: 77px;
+width: 346px;
+height: 25px;
+
+
+}
